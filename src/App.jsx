@@ -2,8 +2,7 @@
 import { useState } from "react";
 import Dashboard from "./Dashboard";
 import "./App.css";
-const API = import.meta.env.VITE_API_URL || "http://localhost:5000";
-
+const API = "https://prepforge-backend-syzd.onrender.com";
 function App() {
   const [page, setPage] = useState("landing");
   const [isLogin, setIsLogin] = useState(true);

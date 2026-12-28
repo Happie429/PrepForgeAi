@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import "./App.css";
 
-const API = "http://localhost:5000";
+const API = "https://prepforge-backend-syzd.onrender.com";
 const HISTORY_KEY = "prepforgeHistory";
 
 const modules = [
